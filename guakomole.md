@@ -1,7 +1,7 @@
 #Guakomole
 ##Ingredients
  *avocado
- *lemon
+ *lime
  *salt
  *Jalapenos
  *feta
